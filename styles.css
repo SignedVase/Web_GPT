@@ -1,0 +1,29 @@
+body{
+    background-color: #EBF9FF;
+    color: #363E42;
+}
+
+.caixa{
+    border-radius: 5px;
+    padding-left: 5px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.destaque{
+    background-color: #114661;
+    color: white;
+}
+
+#h_aval{
+    margin-bottom: 0px;
+}
+
+#p_aval{
+    margin-top: 0px;
+}
+
+main{
+    background-color: white;
+    color: black;
+    box-sizing: border-box;
+}

@@ -1,34 +1,36 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport"
-                content="width=device-width, initial-scale=1.0">
-        <title>Sistema de Avaliações</title>
-    </head>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport"
+            content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Sistema de Avaliações</title>
+</head>
 
-    <body>
-        <header>
-            <h1>Avaliação Semanal</h1>
-        </header>
-        <main>
-            <p>O objetivo dessa aplicação é medir a evolução na vida pessoal de uma pessoa conforme o treinamento fisico por semana</p>
-            <form>
-                <label for="aval">Como foi o treino?</label>
-                <input
-                type="range"
-                id="aval"
-                name="avaliacao"
-                min="1"
-                max="10"
-                step="1"
-                value="5">
-                <button type="submit">Enviar</button>
-            </form> 
-        </main>
-        <footer>
-            <p>Desenvolvido por Augusto Alves</p>
-        </footer>   
-    </body>
-
+<body>
+    <header class="destaque caixa">
+        <h1>Sistema de Avaliações</h1>
+    </header>
+    <main class="caixa">
+        <h3 id="h_aval">Avaliação Semanal</h3>
+        <p id="p_aval">O objetivo dessa aplicação é medir a evolução na vida pessoal de uma pessoa conforme o treinamento fisico por semana</p>
+        <form>
+            <label for="aval">Como foi o treino?</label>
+            <input
+            type="range"
+            id="aval"
+            name="avaliacao"
+            min="1"
+            max="10"
+            step="1"
+            value="5">
+            <button class="destaque caixa" type="submit">Enviar</button>
+        </form>
+        
+    </main>
+    <footer>
+        <p>Desenvolvido por Augusto Alves</p>
+    </footer>
+</body>
 </html>
