@@ -4,18 +4,61 @@
 }
 
 header{
+    display:flex;
+    max-width: 500px;
+    justify-content: center;
+    align-items: center;
     text-align: center;
+    margin: 0 auto;
 }
 
 main{
     background-color: white;
     color: black;
-    padding-left: 5px;
+    padding-left: 10px;
+    padding-bottom: 10px;
 }
 
 body{
     background-color: #EBF9FF;
     color: #363E42;
+}
+
+.fundo_branco{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto
+}
+
+@media (min-width: 700px){
+    .fundo_branco{
+        display:flex;
+        width: 60%;;
+    }
+}
+
+.pergunta{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* Alterar essa largura width para algo mais relativo */
+    width: 200px;
+    gap: 5px;
+}
+
+@media (min-width: 500px){
+    .pergunta{
+        align-items: flex-start;
+    }
+}
+
+.pergunta input,
+.pergunta button{
+    width: 100%;
 }
 
 .caixa{
@@ -33,7 +76,10 @@ body{
 }
 
 #p_aval{
-    margin-top: 1px;
+    margin-top: 5px;
 }
 
-
+/* 
+Modificar o tamanho da barra do input
+Alinhar o rodapé
+*/
