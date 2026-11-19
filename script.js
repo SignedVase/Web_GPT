@@ -31,3 +31,15 @@ function media(valores) {
     throw new TypeError('O argumento deve ser um array.');
     
 }
+
+
+const input_nota = document.getElementById("aval");
+const nota_tela = document.getElementById("nota");
+
+function result(){
+    nota_tela.value = input_nota.value
+}
+
+result();
+
+input_nota.addEventListener("input", result);

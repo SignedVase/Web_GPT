@@ -17,8 +17,9 @@
         <h2 id="h_aval">Avaliação Semanal</h2>
         <p id="p_aval">O objetivo dessa aplicação é medir a evolução na vida pessoal de uma pessoa conforme o treinamento fisico por semana</p>
 
-        <form class="pergunta">
+        <form method="post" class="pergunta">
             <label for="aval">Como foi o treino?</label>
+            
             <input
             type="range"
             id="aval"
@@ -27,6 +28,7 @@
             max="10"
             step="1"
             value="5">
+            <output id="nota" for="aval"></output>
             <button class="destaque caixa" type="submit">Enviar</button>
         </form>
         
