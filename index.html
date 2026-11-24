@@ -5,7 +5,7 @@
     <meta name="viewport"
             content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
+    <script src="html_interaction.js" defer></script>
     <title>Sistema de Avaliações</title>
 </head>
 
@@ -28,7 +28,10 @@
             max="10"
             step="1"
             value="5">
-            <output id="nota" for="aval"></output>
+            <div class="r_nota">
+                <output id="nota" for="aval"></output>
+                <span>/10</span>
+            </div>
             <button class="destaque caixa" type="submit" id="botao">Enviar</button>
         </form>
         

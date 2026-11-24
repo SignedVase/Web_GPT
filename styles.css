@@ -24,6 +24,11 @@ body{
     color: #363E42;
 }
 
+.r_nota{
+    display: flex;
+    align-items: center;
+}
+
 .fundo_branco{
     display:flex;
     flex-direction: column;
