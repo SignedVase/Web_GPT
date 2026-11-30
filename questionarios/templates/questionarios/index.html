@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+{% load static %}
 <head>
     <meta charset="utf-8">
     <meta name="viewport"
             content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
-    <script src="html_interaction.js" defer></script>
+    <link rel="stylesheet" href="{% static 'questionarios/styles.css' %}">
+    <script src="{% static 'questionarios/html_interaction.js' %}" defer></script>
     <title>Sistema de Avaliações</title>
 </head>
 
@@ -18,6 +19,7 @@
         <p id="p_aval">O objetivo dessa aplicação é medir a evolução na vida pessoal de uma pessoa conforme o treinamento fisico por semana</p>
 
         <form method="post" class="pergunta" id="form">
+            {% csrf_token %}
             <label for="aval">Como foi o treino?</label>
             
             <input
