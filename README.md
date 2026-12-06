@@ -11,8 +11,6 @@ Aplicação web educacional para **avaliações semanais**, desenvolvida para es
 
 O objetivo é permitir que pessoas autenticadas respondam a perguntas com notas, respeitando o limite de **uma avaliação por usuário por semana**, enquanto responsáveis autorizados gerenciam perguntas e acompanham resultados.
 
-> [!IMPORTANT]
-> **Este repositório é um projeto de estudos e um protótipo em evolução.** Não é uma aplicação pronta para produção. Uma futura implementação comercial será desenvolvida e mantida separadamente. Este repositório não deve conter dados reais de clientes ou participantes.
 
 ## Funcionalidades e progresso
 

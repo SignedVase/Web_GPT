@@ -11,8 +11,6 @@ An educational web application for **weekly evaluations**, built to learn full-s
 
 The goal is to let authenticated participants rate configurable questions, enforce **one evaluation per user per week**, and eventually provide authorized administrators with question management and reporting tools.
 
-> [!IMPORTANT]
-> **This repository is an evolving learning project and prototype.** It is not production-ready. A future commercial implementation will be developed and maintained separately. No real client or participant data should be stored here.
 
 ## Features and progress
 
