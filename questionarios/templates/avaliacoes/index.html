@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport"
+                content="width=device-width, initial-scale=1.0">
+        <title>Dashoboard Avaliacoes</title>
+    </head>
+
+    <body>
+        <main>
+            {% for avaliacao in aval_auth %}
+
+                <p>{{ avaliacao }}</p>
+                <a href="{% url 'aval_especifica' avaliacao.id %}">Detalhes</a>
+
+            {% empty %}
+                <p>Nenhum registro encontrado.</p>
+            {% endfor %}
+
+        </main>
+        <footer class="fundo_branco">
+            <div class="rodape">
+                <p>Desenvolvido por Augusto Alves</p>
+                <p>Usuário: {{ user.username }}</p>
+            </div>
+            <form method="post" action="{% url 'logout' %}">
+                {% csrf_token %}
+                <button type="submit">Sair do Usuário</button>
+            </form>
+        </footer>
+    </body>
+</html>

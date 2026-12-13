@@ -24,5 +24,6 @@ urlpatterns = [
     path('avaliacao/', views.avaliacao, name="aval"),
     path("accounts/login/",auth_views.LoginView.as_view(template_name="registration/login.html"), name="login"),
     path("accounts/logout/",auth_views.LogoutView.as_view(), name="logout"),
-    path('avaliacoes/', views.avaliacao, name="avaliations"),
+    path('avaliacoes/', views.avaliacoes, name="avaliacoes"),
+    path("avaliacoes/<int:id>/", views.aval_especifica, name="aval_especifica")
 ]
