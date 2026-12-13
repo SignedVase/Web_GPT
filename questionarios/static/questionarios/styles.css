@@ -29,6 +29,14 @@ body{
     align-items: center;
 }
 
+.rodape {
+    display: flex;
+    flex-direction: row; /* Garante que fiquem na mesma linha */
+    align-items: center;
+    justify-content: center; /* Centraliza o bloco na tela */
+    gap: 30px; /* Cria o espaço entre os dois textos (ajuste como preferir) */
+}
+
 .fundo_branco{
     display:flex;
     flex-direction: column;

@@ -1,46 +1,53 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-{% load static %}
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport"
-            content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="{% static 'questionarios/styles.css' %}">
-    <script src="{% static 'questionarios/html_interaction.js' %}" defer></script>
-    <title>Sistema de Avaliações</title>
-</head>
+    {% load static %}
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport"
+                content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="{% static 'questionarios/styles.css' %}">
+        <script src="{% static 'questionarios/html_interaction.js' %}" defer></script>
+        <title>Sistema de Avaliações</title>
+    </head>
 
-<body>
-    <header class="destaque caixa">
-        <h1>Sistema de Avaliações</h1>
-    </header>
-    <main class="caixa fundo_branco">
-        <h2 id="h_aval">Avaliação Semanal</h2>
-        <p id="p_aval">O objetivo dessa aplicação é medir a evolução na vida pessoal de uma pessoa conforme o treinamento fisico por semana</p>
+    <body>
+        <header class="destaque caixa">
+            <h1>Sistema de Avaliações</h1>
+        </header>
+        <main class="caixa fundo_branco">
+            <h2 id="h_aval">Avaliação Semanal</h2>
+            <p id="p_aval">O objetivo dessa aplicação é medir a evolução na vida pessoal de uma pessoa conforme o treinamento fisico por semana</p>
 
-        <form method="post" class="pergunta" id="form">
-            {% csrf_token %}
-            <label for="aval">Como foi o treino?</label>
-            
-            <input
-            type="range"
-            id="aval"
-            name="avaliacao"
-            min="1"
-            max="10"
-            step="1"
-            value="5">
-            <div class="r_nota">
-                <output id="nota" for="aval"></output>
-                <span>/10</span>
+            <form method="post" class="pergunta" id="form">
+                {% csrf_token %}
+                <label for="aval">Como foi o treino?</label>
+
+                <input
+                type="range"
+                id="aval"
+                name="avaliacao"
+                min="1"
+                max="10"
+                step="1"
+                value="5">
+                <div class="r_nota">
+                    <output id="nota" for="aval"></output>
+                    <span>/10</span>
+                </div>
+                <button class="destaque caixa" type="submit" id="botao">Enviar</button>
+                <p id="r_envio"></p>
+            </form>
+
+        </main>
+        <footer class="fundo_branco">
+            <div class="rodape">
+                <p>Desenvolvido por Augusto Alves</p>
+                <p>Usuário: {{ user.username }}</p>
             </div>
-            <button class="destaque caixa" type="submit" id="botao">Enviar</button>
-            <p id="r_envio"></p>
-        </form>
-        
-    </main>
-    <footer class="fundo_branco">
-        <p>Desenvolvido por Augusto Alves</p>
-    </footer>
-</body>
+            <form method="post" action="{% url 'logout' %}">
+                {% csrf_token %}
+                <button type="submit">Sair do Usuário</button>
+            </form>
+        </footer>
+    </body>
 </html>
