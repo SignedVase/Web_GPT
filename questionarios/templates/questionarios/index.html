@@ -19,24 +19,42 @@
             <p id="p_aval">O objetivo dessa aplicação é medir a evolução na vida pessoal de uma pessoa conforme o treinamento fisico por semana</p>
 
             <form method="post" class="pergunta" id="form">
-                {% csrf_token %}
-                <label for="aval">Como foi o treino?</label>
+                {% if perguntas %}
+                    {% csrf_token %}
 
-                <input
-                type="range"
-                id="aval"
-                name="avaliacao"
-                min="1"
-                max="10"
-                step="1"
-                value="5">
-                <div class="r_nota">
-                    <output id="nota" for="aval"></output>
-                    <span>/10</span>
-                </div>
-                <button class="destaque caixa" type="submit" id="botao">Enviar</button>
-                <p id="r_envio"></p>
+                    {% for pergunta in perguntas %}
+                        <div class="campo-pergunta">
+                            <label for="aval_{{ pergunta.id }}">{{ pergunta.enunciado }}</label>
+
+                            <input
+                                type="range"
+                                class="input-aval"
+                                id="aval_{{ pergunta.id }}"
+                                name="nota_{{ pergunta.id }}"
+                                min="{{ pergunta.min }}"
+                                max="{{ pergunta.max }}"
+                                step="1"
+                                value="{{ pergunta.min }}">
+
+                            <div class="r_nota">
+                                <output class="output-nota" id="nota_{{ pergunta.id }}" for="aval_{{ pergunta.id }}"></output>
+                                <span>/{{ pergunta.max }}</span>
+                            </div>
+                        </div>
+                    {% endfor %}
+
+                    <button class="destaque caixa" type="submit" id="botao">Enviar</button>
+                    <p id="r_envio"></p>
+
+                {% else %}
+                    <p>Não há perguntas disponíveis para avaliação no momento.</p>
+                {% endif %}
+
             </form>
+
+
+
+
 
         </main>
         <footer class="fundo_branco">

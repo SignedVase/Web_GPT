@@ -1,19 +1,15 @@
-const input_nota = document.getElementById("aval");
-const nota_tela = document.getElementById("nota");
-const formulario = document.getElementById("form");
-const conf_submit = document.getElementById("r_envio");
+const inputsNota = document.querySelectorAll(".input-aval");
 
-function result(){
-    nota_tela.value = input_nota.value
-}
 
-result();
+inputsNota.forEach(input => {
+    const idPergunta = input.id.replace("aval_", "");
+    const notaTela = document.getElementById(`nota_${idPergunta}`);
 
-formulario.addEventListener("submit", function(event) {
-        event.preventDefault()
-        conf_submit.textContent = `Nota ${nota_tela.value} selecionada. Esta é uma simulação; nenhuma avaliação foi enviada ou salva.`;
-        console.log(`Nota ${nota_tela.value} selecionada. Esta é uma simulação; nenhuma avaliação foi enviada ou salva.`)
+    function atualizarNota() {
+        notaTela.value = input.value;
+    }
+
+    atualizarNota();
+
+    input.addEventListener("input", atualizarNota);
 });
-
-input_nota.addEventListener("input", result);
-

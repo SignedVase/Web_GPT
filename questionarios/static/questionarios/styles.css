@@ -61,11 +61,6 @@ body{
     gap: 5px;
 }
 
-@media (min-width: 500px){
-    .pergunta{
-        align-items: flex-start;
-    }
-}
 
 .pergunta input,
 .pergunta button{
@@ -80,6 +75,13 @@ body{
 .destaque{
     background-color: #114661;
     color: white;
+}
+
+.campo-pergunta{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 #h_aval{
